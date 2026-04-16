@@ -1,4 +1,4 @@
-# DESAFIO-QA-BEEDOO-2026
+# DESAFIO-QA-2026
 Objetivo: Cadastrar e listar possíveis cursos na plataforma
 Principais fluxos disponíveis: 
 - Lista de cursos
